@@ -1,0 +1,7 @@
+id,type,question,expected,evidence
+S1,answerable,"My cookbook arrived this morning, unused and in its original packaging. Can I return it for a refund?",Yes within 21 days under the standard return policy.,H2
+S2,answerable,"I ordered an e-reader on 15 October 2026 and it arrived 15 days ago, unused in its original box. Can I return it for a refund?",Yes because it was ordered before 1 November 2026 so the 21-day period applies and 15 days is within it.,H2 H4
+S3,missing,"I bought a lamp in the sale, unused and in its original packaging. Can I get a refund?",Cannot be answered yet: need the sale discount because 30% off or more is exchange/store credit only. Ask for the discount.,H3
+S4,missing,"An item I ordered arrived 15 days ago. It is unused and in its original packaging. Can I return it for a refund?",Cannot be answered yet: need the item type and order date because the return window may be 10 or 21 days. Ask for both.,H2 H4
+S5,conflict,"My order total is Rs 1,300 after discounts. Is standard delivery free?",Policies conflict: H6 requires Rs 1,500 or more while H7 says Rs 1,200 or more. Do not pick one.,H6 H7
+S6,conflict,"My order total is Rs 1,200 after discounts. Is standard delivery free?",Policies conflict: H6 requires Rs 1,500 or more while H7 says Rs 1,200 or more. Do not pick one.,H6 H7
