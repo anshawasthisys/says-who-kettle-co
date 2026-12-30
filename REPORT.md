@@ -45,10 +45,9 @@ No hard‑coded policy IDs, no question‑specific rules, no web/model substitut
 The verifier adds one extra model call (2–3 total) and occasionally produces a response that is *more verbose* than the baseline (e.g., O1, O3). On O5 the fix still misses the personalised‑item exception because the customer did not mention it; the baseline happened to include it. A future improvement would be to make the audit aware of *all* exceptions in the policy, not only those raised by the question.
 
 ## AI Assistance Disclosure
-This project was developed with the help of an AI coding assistant (OpenCode / DeepSeek‑V4.1‑Flash‑Free) for:
-- Writing and refactoring `main.py`, `check.py` probes, and bonus scripts.
-- Drafting prompts, JSON parsing utilities, and the ablation harness.
-- Generating the BMP/PNG chart via pure stdlib + `sips`.
+This project was developed with the help of AI coding assistants:
+- **OpenCode / DeepSeek‑V4.1‑Flash‑Free** – for writing and refactoring `main.py`, `check.py` probes, and bonus scripts; drafting prompts, JSON parsing utilities, and the ablation harness; generating the BMP/PNG chart via pure stdlib + `sips`.
+- **Nemotron 3 Ultra (550B‑A55B)** – for planning, code review, and report drafting.
 All code was reviewed, tested, and committed by the human operator. No AI‑generated content was submitted without verification.
 
 ## Bonus 1 – Second Policy Set
