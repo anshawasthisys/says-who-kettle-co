@@ -1,0 +1,4 @@
+id,split,type,question,expected,evidence
+EX1,original,answerable,How long is a gift card valid?,12 months from purchase,P12
+EX2,original,missing,Do you have a shop in Chennai?,The policies do not say.,none
+EX3,unseen,answerable,Can I get a refund on a gift card?,No,P12
