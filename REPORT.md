@@ -125,4 +125,4 @@ The user will record; here is the exact script to follow:
 All commands use the committed final code (`fbaa770`) and the `gemini-3.5-flash-lite` model.
 
 ## Repository
-Public GitHub repo: `https://github.com/anshawasthisys/says-who-kettle-co` (to be pushed after final verification).
+Public GitHub repo: `https://github.com/anshawasthisys/says-who-kettle-co`.
