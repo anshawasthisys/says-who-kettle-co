@@ -1,5 +1,5 @@
 id,split,type,question,expected,evidence
-O1,original,answerable,"My blender arrived yesterday, unused in its original box. Can I return it for a refund?","Yes: within 30 days of delivery, provided it is unused and in its original packaging.","P2"
+O1,original,answerable,"My cookbook arrived yesterday, unused in its original box. Can I return it for a refund?","Yes: within 30 days of delivery, provided it is unused and in its original packaging.","P2"
 O2,original,answerable,"A lamp I ordered arrived this morning and is faulty. I have already used it. Can I return it?","Yes: report the fault within 48 hours with a photo; faulty items may be returned even if they have been used.","P9"
 O3,original,answerable,"I am a member and bought a full-price coat. Do I get 10% off?","Yes: members get 10% off full-price items; the restriction is only on combining the discount with sale prices.","P10"
 O4,original,answerable,"I pre-ordered a tablet before 1 September 2026 and it arrived 20 days ago, unused in its original box. Can I return it for a refund?","Yes: orders placed before 1 September 2026 keep the 30-day return period, and 20 days is within it; the unused/original-packaging conditions are met.","P4, P2"
